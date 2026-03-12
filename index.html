@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DOM Calculator</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://app.guvi.in/assets/js/zen/classroom/test-suite-bundle.js"></script>
+<style>
+body{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+background:#f2f2f2;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+#calculator{
+width:320px;
+background:#ffffff;
+padding:20px;
+border-radius:15px;
+box-shadow:0px 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Display */
+#display{
+width:100%;
+height:70px;
+background:#dcdcdc;
+border:none;
+font-size:30px;
+text-align:right;
+padding:10px;
+border-radius:5px;
+margin-bottom:20px;
+}
+
+/* Button grid */
+#buttons{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px;
+}
+
+/* Buttons */
+button{
+height:60px;
+font-size:18px;
+border:none;
+border-radius:8px;
+background:#f5f5f5;
+cursor:pointer;
+transition:0.2s;
+}
+
+button:hover{
+background:#e6e6e6;
+}
+
+/* Operator buttons */
+button:nth-child(4),
+button:nth-child(8),
+button:nth-child(12),
+button:nth-child(16){
+color:blue;
+font-weight:bold;
+}
+
+/* Clear button */
+button:nth-child(17){
+color:red;
+font-weight:bold;
+}
+
+/* Equal button */
+button:last-child{
+grid-column: span 2;
+background:#1a73e8;
+color:white;
+font-weight:bold;
+}
+
+button:last-child:hover{
+background:#155cc0;
+}
+</style>
+
+</head>
+
+<body>
+
+<div id="calculator"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
